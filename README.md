@@ -1,7 +1,5 @@
 # Image Classification Using Convolutional Neural Networks (CNN)
 
-> A complete deep learning project for automated image classification using CNNs — built with Python, TensorFlow/Keras, and a modern web dashboard.
-
 ---
 
 ## Project Structure
@@ -29,7 +27,6 @@ IMAGE CLASSIFICATION WITH CNN/
 ├── run.py                      # Main pipeline entry point
 └── requirements.txt            # Python dependencies
 ```
-
 ---
 
 ## Quick Start
